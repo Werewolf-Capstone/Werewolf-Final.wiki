@@ -1,0 +1,20 @@
+|Field Name	|Data Type	|Default Value
+|Night	|Boolean	|False
+|checkMajority	|Boolean	|False
+|checkMedic	|Boolean	|False
+|checkSeer	|Boolean	|False
+|checkWerewolf	|Boolean	|False
+|Dead	|Array	|[]
+|gameStarted	|Boolean	|False
+|majorityReached	|Boolean	|False
+|Medic	|String	|“”
+|medicChoice	|String	|“”
+|Players	|Array	|[]
+|Seer	|String	|“”
+|seerChoice	|String	|“”
+|Villagers	|Array	|[Sentinel]
+|villagersChoice	|String	|“”
+|votesVillagers	|Array	|[]
+|votesWerewolves	|Array	|[]
+|Werewolves	|Array	|[]
+|werewolvesChoice	|String	|“”
