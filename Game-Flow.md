@@ -1,3 +1,3 @@
 # Game Flow
 
-![Game Flow](https://i.ibb.co/fq2GjZn/GameFlow.png)
+![Game Flow](https://i.ibb.co/Rcvmsn6/GameFlow.png)
