@@ -1,3 +1,5 @@
+Werewolf uses Firebase Firestore to manage every game on the website. The database consists solely of one room collection with the following fields on each room document:
+
 |Field Name	|Data Type	|Default Value
 |Night	|Boolean	|False
 |checkMajority	|Boolean	|False
